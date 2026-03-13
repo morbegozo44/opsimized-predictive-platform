@@ -1,0 +1,8 @@
+streamlit
+pandas
+numpy
+openpyxl
+pydeck
+python-dateutil
+scikit-learn
+requests
